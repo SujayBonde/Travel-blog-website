@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Blog: Incredible India</title>
+    <!-- Tailwind CSS from CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <style>
+      /* Custom styles for a polished look */
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #f7f9fc;
+      }
+
+      /* Hero Section Styling */
+      .hero-section {
+        background: linear-gradient(
+            rgba(255, 255, 255, 0.8),
+            rgba(255, 255, 255, 0.8)
+          ),
+          url("https://placehold.co/1920x1080/E0E7FF/000000?text=India+Travel")
+            center center no-repeat;
+        background-size: cover;
+        animation: fadeIn 1s ease-in-out;
+      }
+
+      /* Fade-in animation for sections */
+      .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeIn 1s forwards;
+        animation-delay: var(--animation-delay, 0s);
+      }
+      @keyframes fadeIn {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Hero button pulse animation */
+      .hero-button-pulse {
+        animation: pulse 2s infinite;
+      }
+
+      @keyframes pulse {
+        0% {
+          box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.7);
+        }
+        70% {
+          box-shadow: 0 0 0 10px rgba(37, 99, 235, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(37, 99, 235, 0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header Section: Made responsive with flex-wrap and space-x utilities -->
+    <header class="p-4 bg-white shadow-md">
+      <div
+        class="container mx-auto flex flex-col sm:flex-row items-center justify-between"
+      >
+        <div
+          class="text-3xl font-bold text-gray-800 tracking-wide mb-4 sm:mb-0"
+        >
+          <span class="text-blue-600">Incredible</span> India
+        </div>
+        <nav
+          class="flex flex-wrap justify-center sm:justify-end space-x-2 sm:space-x-4"
+        >
+          <a
+            href="#"
+            class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors duration-300 px-2 py-1"
+            >HOME</a
+          >
+          <a
+            href="#"
+            class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors duration-300 px-2 py-1"
+            >DESTINATIONS</a
+          >
+          <a
+            href="#"
+            class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors duration-300 px-2 py-1"
+            >ABOUT</a
+          >
+          <a
+            href="#"
+            class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors duration-300 px-2 py-1"
+            >CONTACT</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section: Grid layout is now responsive on small screens -->
+    <section class="hero-section py-12 lg:py-24">
+      <div class="container mx-auto fade-in p-4">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div class="text-content p-4">
+            <div
+              class="travel-blog-heading text-4xl lg:text-5xl font-bold mb-4 text-gray-800"
+            >
+              Discover the Diverse Landscapes of India
+            </div>
+            <div class="mb-4">
+              <p class="text-gray-600">
+                Explore the vibrant colors, rich history, and diverse landscapes
+                of India. From the majestic Himalayas to the serene beaches,
+                this country offers a travel experience unlike any other.
+              </p>
+            </div>
+            <a
+              href="#"
+              class="inline-block bg-blue-600 text-white font-semibold py-2 px-6 rounded-full shadow-md hover:bg-blue-700 transition-colors hero-button-pulse"
+            >
+              Start your journey
+            </a>
+          </div>
+          <div class="image-content rounded-xl shadow-lg mt-8 lg:mt-0">
+            <!-- Placeholder image with fallback -->
+            <img
+              src="images/incredible-india.jpeg"
+              alt="Diverse Indian landscape"
+              class="w-full h-auto rounded-xl"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <main class="container mx-auto py-12 px-4">
+      <!-- Northern India: The Land of Forts and Mountains -->
+      <section class="mb-12 fade-in" style="--animation-delay: 0.2s">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div>
+            <h2 class="text-3xl font-bold mb-4 text-gray-800">
+              Northern India: Land of Forts and Mountains
+            </h2>
+            <p class="text-gray-600 mb-4">
+              Northern India is a traveler's paradise, offering a blend of
+              ancient history, spiritual sites, and breathtaking natural beauty.
+              The region is home to the stunning Himalayas, the iconic Taj
+              Mahal, and the colorful forts of Rajasthan.
+            </p>
+            <a href="#" class="text-blue-600 font-semibold hover:underline"
+              >read more</a
+            >
+          </div>
+          <div class="mt-8 lg:mt-0">
+            <!-- Placeholder image with fallback -->
+            <img
+              src="images/himalay-mountains.jpeg"
+              alt="Himalayan mountains"
+              class="w-full h-auto rounded-xl"
+            />
+          </div>
+        </div>
+        <!-- Responsive card grid: stacks on mobile, 2 columns on tablets, 4 on desktops -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+          <div
+            class="card bg-white p-4 rounded-xl shadow-md transition-transform hover:scale-105"
+          >
+            <img
+              src="images/taj-mahal.jpg"
+              class="w-full h-32 object-cover rounded-lg mb-4"
+              alt="Taj Mahal"
+            />
+            <p class="text-sm text-gray-500">01</p>
+            <h3 class="font-semibold text-lg text-gray-800 mt-1">Taj Mahal</h3>
+            <p class="text-xs text-gray-600">
+              The magnificent monument of love, a UNESCO World Heritage Site in
+              Agra.
+            </p>
+          </div>
+          <div
+            class="card bg-white p-4 rounded-xl shadow-md transition-transform hover:scale-105"
+          >
+            <img
+              src="images/pink-city.jpeg"
+              alt="Jaipur Pink City"
+              class="w-full h-32 object-cover rounded-lg mb-4"
+            />
+            <p class="text-sm text-gray-500">02</p>
+            <h3 class="font-semibold text-lg text-gray-800 mt-1">Jaipur</h3>
+            <p class="text-xs text-gray-600">
+              Explore the "Pink City" with its stunning palaces and vibrant
+              bazaars.
+            </p>
+          </div>
+          <div
+            class="card bg-white p-4 rounded-xl shadow-md transition-transform hover:scale-105"
+          >
+            <img
+              src="images/old-delhi.jpeg"
+              class="w-full h-32 object-cover rounded-lg mb-4"
+              alt="Old Delhi"
+            />
+            <p class="text-sm text-gray-500">03</p>
+            <h3 class="font-semibold text-lg text-gray-800 mt-1">Delhi</h3>
+            <p class="text-xs text-gray-600">
+              A historical hub with ancient monuments and bustling modern life.
+            </p>
+          </div>
+          <div
+            class="card bg-white p-4 rounded-xl shadow-md transition-transform hover:scale-105"
+          >
+            <img
+              src="images/golden-temple.jpeg"
+              alt="Golden Temple"
+              class="w-full h-32 object-cover rounded-lg mb-4"
+            />
+            <p class="text-sm text-gray-500">04</p>
+            <h3 class="font-semibold text-lg text-gray-800 mt-1">Amritsar</h3>
+            <p class="text-xs text-gray-600">
+              The spiritual home of the Sikhs, famous for the Golden Temple.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Southern India: The Coastal and Temple Trails -->
+      <section class="mb-12 fade-in" style="--animation-delay: 0.4s">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div>
+            <h2 class="text-3xl font-bold mb-4 text-gray-800">
+              Southern India: The Coastal and Temple Trails
+            </h2>
+            <p class="text-gray-600 mb-4">
+              Southern India is a sanctuary of tranquility, known for its lush
+              greenery, calm backwaters, and ancient temple architecture. The
+              states of Kerala, Tamil Nadu, and Karnataka offer a peaceful
+              escape from the busy cities.
+            </p>
+            <a href="#" class="text-blue-600 font-semibold hover:underline"
+              >read more</a
+            >
+          </div>
+          <div class="mt-8 lg:mt-0">
+            <!-- Placeholder image with fallback -->
+            <img
+              src="images/kerala-blackwater.jpg"
+              alt="Kerala Backwaters"
+              class="w-full h-auto rounded-xl"
+            />
+          </div>
+        </div>
+        <!-- Responsive grid for bullet points -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-8">
+          <div class="p-4 bg-white rounded-xl shadow-md">
+            <h3 class="font-semibold text-lg text-gray-800 mb-2">Kerala</h3>
+            <p class="text-sm text-gray-600">
+              Known as "God's Own Country," famous for its backwaters and
+              beaches.
+            </p>
+          </div>
+          <div class="p-4 bg-white rounded-xl shadow-md">
+            <h3 class="font-semibold text-lg text-gray-800 mb-2">Tamil Nadu</h3>
+            <p class="text-sm text-gray-600">
+              A land of magnificent temples and vibrant cultural traditions.
+            </p>
+          </div>
+          <div class="p-4 bg-white rounded-xl shadow-md">
+            <h3 class="font-semibold text-lg text-gray-800 mb-2">Goa</h3>
+            <p class="text-sm text-gray-600">
+              A popular destination for its beautiful beaches and vibrant
+              nightlife.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Western India: Deserts, Beaches, and Modern Metros -->
+      <section class="mb-12 fade-in" style="--animation-delay: 0.6s">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div>
+            <!-- Placeholder image with fallback -->
+            <img
+              src="images/mumbai-skylight.jpeg"
+              alt="Mumbai skyline"
+              class="w-full h-auto rounded-xl"
+            />
+          </div>
+          <div>
+            <h2 class="text-3xl font-bold mb-4 text-gray-800">
+              Western India: Deserts, Beaches, and Modern Metros
+            </h2>
+            <p class="text-gray-600 mb-4">
+              Experience the vibrant fusion of tradition and modernity in
+              Western India. From the financial capital of Mumbai to the
+              colorful culture of Gujarat and the stunning beaches of Goa.
+            </p>
+            <a href="#" class="text-blue-600 font-semibold hover:underline"
+              >read more</a
+            >
+          </div>
+        </div>
+        <!-- Responsive flexbox for the small images -->
+        <div class="flex flex-col sm:flex-row justify-end gap-4 mt-4">
+          <img
+            src="images/Goa Beach.png"
+            alt="Goa Beach"
+            class="rounded-xl w-full sm:w-1/2 lg:w-1/4"
+          />
+          <img
+            src="images/Gujarat culture.png"
+            alt="Gujarat culture"
+            class="rounded-xl w-full sm:w-1/2 lg:w-1/4"
+          />
+        </div>
+      </section>
+
+      <!-- Eastern India: Natural Beauty and Cultural Heritage -->
+      <section class="mb-12 fade-in" style="--animation-delay: 0.8s">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div>
+            <!-- Placeholder image with fallback -->
+            <img
+              src="images/Howrah Bridge.jpg"
+              alt="Howrah Bridge, Kolkata"
+              class="w-full h-auto rounded-xl"
+            />
+          </div>
+          <div>
+            <h2 class="text-3xl font-bold mb-4 text-gray-800">
+              Eastern India: Natural Beauty and Cultural Heritage
+            </h2>
+            <p class="text-gray-600 mb-4">
+              Discover the lesser-explored gems of Eastern India. From the
+              colonial charm of Kolkata to the serene hill stations of
+              Darjeeling and the unique ecosystem of the Sunderbans.
+            </p>
+            <a href="#" class="text-blue-600 font-semibold hover:underline"
+              >read more</a
+            >
+          </div>
+        </div>
+        <!-- Responsive flexbox for the small images -->
+        <div class="flex flex-col sm:flex-row justify-end gap-4 mt-4">
+          <img
+            src="images/Darjeeling tea plantations.jpg"
+            alt="Darjeeling tea plantations"
+            class="rounded-xl w-full sm:w-1/2 lg:w-1/4"
+          />
+          <img
+            src="images/Sunderbans National Park.jpg"
+            alt="Sunderbans National Park"
+            class="rounded-xl w-full sm:w-1/2 lg:w-1/4"
+          />
+        </div>
+      </section>
+
+      <!-- Travel Tips for India Section -->
+      <section class="mb-12 fade-in" style="--animation-delay: 1s">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div>
+            <h2 class="text-3xl font-bold mb-4 text-gray-800">
+              Essential Travel Tips for Your India Trip
+            </h2>
+            <p class="text-gray-600 mb-4">
+              Make your travel experience in India seamless with our expert tips
+              on packing, budgeting, and navigating cultural nuances. We've got
+              you covered for a stress-free journey.
+            </p>
+            <a href="#" class="text-blue-600 font-semibold hover:underline"
+              >read more</a
+            >
+          </div>
+          <!-- Responsive flexbox for the small images -->
+          <div class="flex flex-col sm:flex-row justify-end gap-4 mt-4">
+            <img
+              src="images/Indian_Passport.jpg"
+              alt="Passport and travel documents"
+              class="rounded-xl w-32 h-40"
+            />
+
+            <img
+              src="images/Indian food.jpg"
+              alt="Indian food"
+              class="rounded-xl w-full sm:w-1/2 lg:w-1/4"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- New Section: Traveling Experience -->
+      <section class="mb-12 fade-in" style="--animation-delay: 1.2s">
+        <h2 class="text-3xl font-bold mb-4 text-gray-800">
+          Our Journey: Cruising the Kerala Backwaters
+        </h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div>
+            <p class="text-gray-600 mb-4">
+              One of our most memorable experiences in India was cruising the
+              serene backwaters of Kerala. Gliding along in a traditional
+              houseboat, we were surrounded by lush green paddy fields and
+              coconut groves. The gentle lapping of water, the sight of local
+              life along the banks, and the warm, humid air created a truly
+              magical and tranquil atmosphere. It was a perfect escape from the
+              hustle and bustle, offering a unique glimpse into the rhythm of
+              rural life in South India.
+            </p>
+            <a href="#" class="text-blue-600 font-semibold hover:underline"
+              >read the full story</a
+            >
+          </div>
+          <div class="mt-8 lg:mt-0">
+            <!-- Placeholder image with fallback -->
+            <img
+              src="images/Kerala backwaters houseboat.png"
+              alt="Kerala backwaters houseboat"
+              class="w-full h-auto rounded-xl"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Section: Made responsive with grid-cols and flex-wrap -->
+    <footer class="bg-gray-800 text-white py-12 px-4">
+      <div
+        class="container mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8"
+      >
+        <!-- About Section -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4">About Travel Blog</h3>
+          <p class="text-sm text-gray-400">
+            Your go-to source for travel inspiration, tips, and destination
+            guides. We help you explore the world, one adventure at a time.
+          </p>
+        </div>
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+          <ul class="text-sm space-y-2">
+            <li>
+              <a
+                href="#"
+                class="text-gray-400 hover:text-white transition-colors duration-300"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="text-gray-400 hover:text-white transition-colors duration-300"
+                >Destinations</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="text-gray-400 hover:text-white transition-colors duration-300"
+                >About Us</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="text-gray-400 hover:text-white transition-colors duration-300"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+        <!-- Follow Us -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+          <ul class="flex flex-wrap space-x-4">
+            <li>
+              <a href="https://www.linkedin.com/in/sujay-bonde-7a3b95314" style="color: yellow; text-decoration: underline"
+                >LinkedIn</a
+              >
+            </li>
+            <li>
+              <a href="https://github.com/SujayBonde" style="color: yellow; text-decoration: underline"
+                >GitHub</a
+              >
+            </li>
+            <li>
+              <a href="https://x.com/Sujay_Bonde" style="color: yellow; text-decoration: underline"
+                >Twitter</a
+              >
+            </li>
+            <li>
+              <a href="https://www.facebook.com/sujay.bonde.3" style="color: yellow; text-decoration: underline"
+                >Facebook</a
+              >
+            </li>
+            <li>
+              <a href="https://www.instagram.com/itz_sujay_bonde/" style="color: yellow; text-decoration: underline"
+                >Instagram</a
+              >
+            </li>
+          </ul>
+        </div>
+        <!-- Newsletter Signup -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Newsletter</h3>
+          <p class="text-sm text-gray-400 mb-4">
+            Stay updated with our latest blog posts and travel tips.
+          </p>
+          <form class="flex flex-col sm:flex-row">
+            <input
+              type="email"
+              placeholder="Your email address"
+              class="w-full p-2 rounded-t-md sm:rounded-l-md sm:rounded-t-none text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+            <button
+              type="submit"
+              class="bg-blue-600 text-white p-2 rounded-b-md sm:rounded-r-md sm:rounded-b-none hover:bg-blue-700 transition-colors duration-300 mt-2 sm:mt-0"
+            >
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="text-center text-sm text-gray-500 mt-8">
+        &copy; 2025 Travel Blog. All rights reserved. | Made by 
+        <span style="color: white; font-weight: bold;">Sujay</span>
+      </div>
+      
+    </footer>
+  </body>
+</html>
